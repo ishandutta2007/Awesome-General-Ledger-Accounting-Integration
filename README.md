@@ -67,7 +67,7 @@ The sector exhibits a **hybrid market structure**: **moderately concentrated at 
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted descending by GitHub Stars_Count.*
+*Sorted descending by GitHub_Stars_Count.*
 
 - **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Self-hostable iPaaS workflow automation hub transforming payroll CSVs, Stripe payouts, and expense approvals into balanced Chart of Accounts journal entries via REST APIs.
