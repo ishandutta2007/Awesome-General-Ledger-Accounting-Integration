@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Paycom GL Concierge](https://paycom.com)**  
-
-  Automated payroll-to-General-Ledger integration service mapping employee wages, taxes, deductions, and departmental labor allocations directly into accounting formats with zero manual spreadsheet reformatting.
-
-
-
-- **[Intuit QuickBooks Online](https://intuit.com)**  
-
-  Ubiquitous cloud accounting and General Ledger platform offering automated bank feeds, payroll/expense journal sync, Chart of Accounts rules, and 750+ native app integrations.
-
-
-
-- **[Xero](https://xero.com)**  
-
-  Cloud-native General Ledger and accounting software featuring open REST APIs, real-time bank reconciliation, multi-currency tracking categories, and seamless payroll/billing connectors.
-
-
-
-- **[Oracle NetSuite](https://netsuite.com)**  
-
-  Enterprise cloud ERP and multi-subsidiary General Ledger automating intercompany eliminations, revenue recognition schedules, dimensional segments, and real-time SuiteTalk API integrations.
-
-
-
-- **[Sage Intacct](https://sage.com)**  
-
-  Cloud financial management platform celebrated for its multi-dimensional General Ledger, automated payroll/billing journal postings, continuous consolidation, and open XML/REST APIs.
-
-
-
-- **[BlackLine](https://blackline.com)**  
-
-  Industry-benchmark financial close and General Ledger reconciliation SaaS automating high-volume journal entry creation, balance sheet substantiation, and audit binder preparation.
-
-
-
-- **[FloQast](https://floqast.com)**  
-
-  Accounting workflow and close management platform uniting month-end close checklists, automated GL account reconciliations, Flux variance analysis, and ERP live sync.
-
-
-
-- **[Numeric](https://numeric.io)**  
-
-  AI-driven financial close and accounting operations platform integrating directly with ERPs to automate sub-ledger-to-GL reconciliations, close checklists, and Flux explanations.
-
-
-
-- **[Puzzle.io](https://puzzle.io)**  
-
-  AI-powered autonomous General Ledger built for startups integrating natively with Stripe, Gusto, Rippling, Brex, and Ramp to generate real-time accrual journal entries and cash-burn metrics.
-
-
-
-- **[Rillet](https://rillet.com)**  
-
-  AI-native ERP and General Ledger designed for high-growth SaaS businesses automating multi-entity accounting, Stripe/Salesforce ASC 606 journal entries, and continuous close.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Paycom GL Concierge](https://paycom.com)** | Automated payroll-to-General-Ledger integration service mapping employee wages, taxes, deductions, and departmental labor allocations directly into accounting formats with zero manual spreadsheet reformatting. | ~$25–$36/employee/month (estimated; plus 15%–30% one-time setup fee) | No free tier or free trial; requires a personalized sales demo. |
+| **[Intuit QuickBooks Online](https://intuit.com)** | Ubiquitous cloud accounting and General Ledger platform offering automated bank feeds, payroll/expense journal sync, Chart of Accounts rules, and 750+ native app integrations. | $20/month (Solopreneur); $38/month (Simple Start, 1 user) | Permanent QuickBooks Free tier ($0/mo, 1 user, bank connection, limited monthly invoices); 30-day free trial on paid plans (credit card required). |
+| **[Xero](https://xero.com)** | Cloud-native General Ledger and accounting software featuring open REST APIs, real-time bank reconciliation, multi-currency tracking categories, and seamless payroll/billing connectors. | ~$32/month (standard starter plan, varies by region) | No permanent free tier; 30-day free trial with full access (no credit card required). |
+| **[Oracle NetSuite](https://netsuite.com)** | Enterprise cloud ERP and multi-subsidiary General Ledger automating intercompany eliminations, revenue recognition schedules, dimensional segments, and real-time SuiteTalk API integrations. | ~$999–$1,500+/month base platform + ~$99–$199/user/month (estimated) | No self-service free trial; interactive product tours and custom guided trial environments via sales/partners. |
+| **[Sage Intacct](https://sage.com)** | Cloud financial management platform celebrated for its multi-dimensional General Ledger, automated payroll/billing journal postings, continuous consolidation, and open XML/REST APIs. | ~$10,920–$12,000/year (Core Financial Management, 1 user, estimated) | No self-service free trial; live guided demos and partner-provisioned test environments available. |
+| **[BlackLine](https://blackline.com)** | Industry-benchmark financial close and General Ledger reconciliation SaaS automating high-volume journal entry creation, balance sheet substantiation, and audit binder preparation. | ~$12,800–$17,500/year (entry-level module packages, estimated) | No free tier or free trial; personalized guided demo only. |
+| **[FloQast](https://floqast.com)** | Accounting workflow and close management platform uniting month-end close checklists, automated GL account reconciliations, Flux variance analysis, and ERP live sync. | ~$10,000–$12,000/year (basic package, estimated; plus $5k–$30k+ implementation) | No free tier or free trial; custom demo and quote only. |
+| **[Numeric](https://numeric.io)** | AI-driven financial close and accounting operations platform integrating directly with ERPs to automate sub-ledger-to-GL reconciliations, close checklists, and Flux explanations. | $30/user/month (Essentials tier) | No self-service free trial; sales-led demo and consultation required. |
+| **[Puzzle.io](https://puzzle.io)** | AI-powered autonomous General Ledger built for startups integrating natively with Stripe, Gusto, Rippling, Brex, and Ramp to generate real-time accrual journal entries and cash-burn metrics. | $30/month ($25/month billed annually) for Starter plan | No permanent free tier; 14-day free trial on software plans. |
+| **[Rillet](https://rillet.com)** | AI-native ERP and General Ledger designed for high-growth SaaS businesses automating multi-entity accounting, Stripe/Salesforce ASC 606 journal entries, and continuous close. | ~$20,000–$25,000+/year (entry-level annual contract, unlimited seats, estimated) | No self-service free trial; personalized demo and scoping consultation required. |
 
 
 
